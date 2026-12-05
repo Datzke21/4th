@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 4th Monthsary Rodora 🌻</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    font-family: Georgia, serif;
+    color: white;
+    background: linear-gradient(135deg,#24152e,#78475d);
+    position: relative;
+    isolation: isolate;
+    overflow-x: hidden;
+}
+
+/* TRANSPARENT COUPLE PHOTO BACKGROUND */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("couple.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0.25;
+    z-index: -1;
+}
+
+.container {
+    width: 100%;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    color: #ffe18a;
+    text-shadow: 0 0 15px #ffbd40;
+}
+
+h2 {
+    color: #ffe4e9;
+}
+
+svg {
+    width: 320px;
+    max-width: 90vw;
+    filter: drop-shadow(0 0 12px #ffcf52);
+}
+
+.draw {
+    fill: none;
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: draw 2s ease forwards;
+}
+
+.petal {
+    stroke: #ffca28;
+}
+
+.center {
+    stroke: #a75c20;
+    animation-delay: 1.7s;
+}
+
+.stem, .leaf {
+    stroke: #75d46c;
+}
+
+@keyframes draw {
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+.message {
+    max-width: 430px;
+    width: 95%;
+    padding: 22px;
+    margin: 15px auto;
+    border-radius: 20px;
+    background: rgba(35,15,40,0.55);
+    border: 1px solid rgba(255,255,255,0.4);
+    backdrop-filter: blur(8px);
+    line-height: 1.8;
+    box-shadow: 0 0 20px rgba(255,200,100,.2);
+}
+
+.message h3 {
+    color: #ffe18a;
+}
+
+button {
+    padding: 13px 25px;
+    margin: 8px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(45deg,#ffb52e,#ffe68b);
+    color: #542c24;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 0 15px #ffce55;
+    transition: .3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+.music-status {
+    color: #ffe8bd;
+    font-size: 13px;
+    margin: 5px;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    pointer-events: none;
+    animation: floatUp 7s linear forwards;
+    z-index: 3;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.footer {
+    padding: 15px;
+    color: #ffe3bd;
+    font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="bgMusic" loop>
+    <source src="Love.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+<h1>🌻 Happy 4th Monthsary! 🌻</h1>
+<h2>For My Dearest Rodora ,HON ❤️</h2>
+
+<!-- ANIMATED SUNFLOWER -->
+<svg id="flower" viewBox="0 0 300 400">
+
+<g>
+<path pathLength="1" class="draw petal" style="animation-delay:0s"
+d="M150 140 C110 100 120 40 150 20 C180 40 190 100 150 140Z"/>
+
+<path pathLength="1" class="draw petal" style="animation-delay:.2s"
+d="M150 140 C110 100 60 90 45 120 C65 155 110 160 150 140Z"/>
+
+<path pathLength="1" class="draw petal" style="animation-delay:.4s"
+d="M150 140 C190 100 240 90 255 120 C235 155 190 160 150 140Z"/>
+
+<path pathLength="1" class="draw petal" style="animation-delay:.6s"
+d="M150 140 C100 150 70 190 90 215 C125 210 145 175 150 140Z"/>
+
+<path pathLength="1" class="draw petal" style="animation-delay:.8s"
+d="M150 140 C200 150 230 190 210 215 C175 210 155 175 150 140Z"/>
+
+<path pathLength="1" class="draw petal" style="animation-delay:1s"
+d="M150 140 C115 190 120 235 150 250 C180 235 185 190 150 140Z"/>
+
+<path pathLength="1" class="draw petal" style="animation-delay:1.2s"
+d="M150 140 C80 115 35 150 65 180 C100 180 130 160 150 140Z"/>
+
+<path pathLength="1" class="draw petal" style="animation-delay:1.4s"
+d="M150 140 C220 115 265 150 235 180 C200 180 170 160 150 140Z"/>
+</g>
+
+<circle pathLength="1" class="draw center"
+cx="150" cy="140" r="38"/>
+
+<path pathLength="1" class="draw stem"
+style="animation-delay:2s"
+d="M150 178 C145 230 155 285 150 350"/>
+
+<path pathLength="1" class="draw leaf"
+style="animation-delay:2.5s"
+d="M150 260 C110 220 65 240 85 275 C110 290 135 275 150 260Z"/>
+
+<path pathLength="1" class="draw leaf"
+style="animation-delay:2.8s"
+d="M150 300 C190 260 230 280 210 310 C185 330 165 315 150 300Z"/>
+
+</svg>
+
+<!-- LOVE MESSAGE -->
+<div class="message">
+
+<h2>To My Beautiful Rodora HON ❤️</h2>
+
+<p>
+Like this sunflower, my love for you keeps growing.
+You are my sunshine, my happiness, and my favorite person.
+Thank you for these four beautiful months together.
+</p>
+
+<p>
+I promise to keep choosing you, loving you,
+and making beautiful memories with you.
+No matter what happens, I want us to keep growing together.
+</p>
+
+<h3>Happy 4th Monthsary, My Love! 🌻</h3>
+
+<h2>I LOVE YOU, HON! ❤️</h2>
+
+<p>Forever yours. 💗</p>
+
+</div>
+
+<!-- MUSIC BUTTON -->
+<button id="musicBtn" onclick="toggleMusic()">
+🎵 Play Romantic Music
+</button>
+
+<p class="music-status" id="musicStatus">
+A special song for you, Rodora ❤️
+</p>
+
+<!-- OTHER BUTTONS -->
+<button onclick="redrawFlower()">
+🌻 Draw Sunflower Again
+</button>
+
+<button onclick="makeHearts()">
+❤️ Send Love
+</button>
+
+<div class="footer">
+Made with love, especially for Rodora 🌻
+</div>
+
+</div>
+
+<script>
+
+// MUSIC PLAYER
+const music = document.getElementById("bgMusic");
+const musicBtn = document.getElementById("musicBtn");
+const musicStatus = document.getElementById("musicStatus");
+
+music.volume = 0.5;
+
+function toggleMusic() {
+
+    if (music.paused) {
+
+        music.play().then(() => {
+            musicBtn.innerHTML = "⏸ Pause Music";
+            musicStatus.innerHTML = "🎶 Playing our special song ❤️";
+        }).catch(() => {
+            musicStatus.innerHTML =
+            "Please add romantic.mp3 to your folder.";
+        });
+
+    } else {
+
+        music.pause();
+        musicBtn.innerHTML = "🎵 Play Romantic Music";
+        musicStatus.innerHTML = "Music paused ❤️";
+
+    }
+}
+
+// FLOATING HEARTS
+function makeHearts() {
+
+    const symbols = ["❤️","💗","💕","🌻","💖"];
+
+    for (let i = 0; i < 35; i++) {
+
+        const heart = document.createElement("div");
+
+        heart.className = "heart";
+        heart.innerHTML =
+            symbols[Math.floor(Math.random()*symbols.length)];
+
+        heart.style.left = Math.random()*100 + "vw";
+        heart.style.fontSize = (15 + Math.random()*25) + "px";
+        heart.style.animationDuration = (4 + Math.random()*5) + "s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => heart.remove(), 9000);
+    }
+}
+
+// DRAW FLOWER AGAIN
+const flower = document.getElementById("flower");
+const originalFlower = flower.innerHTML;
+
+function redrawFlower() {
+
+    flower.innerHTML = "";
+
+    setTimeout(() => {
+        flower.innerHTML = originalFlower;
+        makeHearts();
+    }, 100);
+}
+
+</script>
+
+</body>
+</html>
